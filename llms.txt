@@ -1,0 +1,51 @@
+# Geotecnia1 — Copiapó
+
+> Geotechnical engineering services in Copiapó, Chile.
+
+## Services
+- [Aislacion Sismica](https://copiapo.geotecnia1.com/aislacion-sismica/)
+- [Anclajes](https://copiapo.geotecnia1.com/anclajes/)
+- [Calicatas](https://copiapo.geotecnia1.com/calicatas/)
+- [Cbr Vial](https://copiapo.geotecnia1.com/cbr-vial/)
+- [Cimentaciones](https://copiapo.geotecnia1.com/cimentaciones/)
+- [Columnas Grava](https://copiapo.geotecnia1.com/columnas-grava/)
+- [Densidad Cono Arena](https://copiapo.geotecnia1.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://copiapo.geotecnia1.com/ensayo-cpt/)
+- [Ensayos Proctor](https://copiapo.geotecnia1.com/ensayos-proctor/)
+- [Estabilidad Taludes](https://copiapo.geotecnia1.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://copiapo.geotecnia1.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://copiapo.geotecnia1.com/excavaciones-subterraneo/)
+- [Exploracion](https://copiapo.geotecnia1.com/exploracion/)
+- [Geotecnia Vial](https://copiapo.geotecnia1.com/geotecnia-vial/)
+- [Granulometria](https://copiapo.geotecnia1.com/granulometria/)
+- [Inyecciones](https://copiapo.geotecnia1.com/inyecciones/)
+- [Laboratorio In Situ](https://copiapo.geotecnia1.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://copiapo.geotecnia1.com/laboratorio-lab/)
+- [Licuefaccion](https://copiapo.geotecnia1.com/licuefaccion/)
+- [Limites Atterberg](https://copiapo.geotecnia1.com/limites-atterberg/)
+- [Losas Fundacion](https://copiapo.geotecnia1.com/losas-fundacion/)
+- [Masw](https://copiapo.geotecnia1.com/masw/)
+- [Mejoramiento](https://copiapo.geotecnia1.com/mejoramiento/)
+- [Microzonificacion Sismica](https://copiapo.geotecnia1.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://copiapo.geotecnia1.com/monitoreo-excavaciones/)
+- [Muros Contencion](https://copiapo.geotecnia1.com/muros-contencion/)
+- [Pavimento Flexible](https://copiapo.geotecnia1.com/pavimento-flexible/)
+- [Pavimento Rigido](https://copiapo.geotecnia1.com/pavimento-rigido/)
+- [Permeabilidad In Situ](https://copiapo.geotecnia1.com/permeabilidad-in-situ/)
+- [Pilotes](https://copiapo.geotecnia1.com/pilotes/)
+- [Refraccion Sismica](https://copiapo.geotecnia1.com/refraccion-sismica/)
+- [Resistividad](https://copiapo.geotecnia1.com/resistividad/)
+- [Sismica](https://copiapo.geotecnia1.com/sismica/)
+- [Sondajes Spt](https://copiapo.geotecnia1.com/sondajes-spt/)
+- [Taludes](https://copiapo.geotecnia1.com/taludes/)
+- [Triaxial](https://copiapo.geotecnia1.com/triaxial/)
+- [Tuneles Suelo Blando](https://copiapo.geotecnia1.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://copiapo.geotecnia1.com/vibrocompactacion/)
+- [Zapatas](https://copiapo.geotecnia1.com/zapatas/)
+
+## Contact
+- Website: https://copiapo.geotecnia1.com/
+
+## About
+This site provides geotechnical engineering services in Copiapó, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
